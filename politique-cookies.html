@@ -6,6 +6,9 @@
 <title>Politique de cookies — Simule Épargne</title>
 <meta name="description" content="Politique de cookies de Simule Épargne — quels cookies sont utilisés et comment les gérer.">
 <meta name="robots" content="noindex, follow">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="canonical" href="https://simulepargne.com/politique-cookies.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
@@ -71,8 +74,59 @@ footer{background:#0D1F18;padding:3.5rem 2.5rem 2rem}
 .foot-copy a{color:#4A5E55;text-decoration:underline}
 .foot-copy a:hover{color:#C8BFA8}
 </style>
+<!-- Consent Mode v2 Advanced — défauts avant GTM -->
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {
+  'analytics_storage':     'denied',
+  'ad_storage':            'denied',
+  'ad_user_data':          'denied',
+  'ad_personalization':    'denied',
+  'functionality_storage': 'granted',
+  'security_storage':      'granted',
+  'wait_for_update':       500
+});
+gtag('set', 'ads_data_redaction', true);
+gtag('set', 'url_passthrough', false);
+</script>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KXWQPM96');</script>
+<!-- End Google Tag Manager -->
+<!-- Axeptio CMP -->
+<script>
+window.axeptioSettings = {
+  clientId: "69c95d6da2a6a8a13b675095",
+  cookiesVersion: "simulepargne-fr",
+  googleConsentMode: "advanced"
+};
+(function(d, s) {
+  var t = d.getElementsByTagName(s)[0], e = d.createElement(s);
+  e.async = true; e.src = "//static.axept.io/sdk.js";
+  t.parentNode.insertBefore(e, t);
+})(document, "script");
+void 0 === window._axeptio_userConsent && (window._axeptio_userConsent = {});
+document.addEventListener("axeptio_cookies_complete", function(e) {
+  var choices = e.detail || {};
+  gtag('consent', 'update', {
+    'analytics_storage':  choices.google_analytics ? 'granted' : 'denied',
+    'ad_storage':         choices.google_ads       ? 'granted' : 'denied',
+    'ad_user_data':       choices.google_ads       ? 'granted' : 'denied',
+    'ad_personalization': choices.google_ads       ? 'granted' : 'denied'
+  });
+  window.dataLayer = window.dataLayer || [];
+  dataLayer.push({event:'axeptio_consent_update', analytics_consent: choices.google_analytics ? 'granted' : 'denied'});
+});
+</script>
 </head>
 <body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KXWQPM96"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <nav role="navigation" aria-label="Navigation principale">
   <a class="nav-brand" href="index.html">Simule<span> Épargne</span></a>
@@ -138,6 +192,7 @@ footer{background:#0D1F18;padding:3.5rem 2.5rem 2rem}
       <a href="index.html#simulateur">Simulateur</a>
       <a href="index.html#faq">FAQ</a>
       <a href="articles/index.html">Articles</a>
+      <a href="a-propos.html">À propos</a>
     </nav>
     <p class="foot-disc">Ce site est éducatif et ne constitue pas un conseil en investissement. Les simulations sont données à titre indicatif. Pour toute décision financière, consultez un professionnel agréé.</p>
     <p class="foot-copy">© 2026 Simule Épargne — <a href="mentions-legales.html">Mentions légales</a> · <a href="politique-cookies.html">Politique cookies</a></p>

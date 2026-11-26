@@ -1,0 +1,17 @@
+# Simule Épargne
+
+> Site éducatif gratuit en français pour comprendre comment l'épargne et les intérêts composés fonctionnent, sans jargon. Ce n'est pas un conseil en investissement.
+
+## Outils
+- [Simulateur d'épargne](https://simulepargne.com/#simulateur): projection par intérêts composés avec capital, versement mensuel, taux et durée. Le taux utilisé est toujours affiché.
+- [Modèle de budget 50/30/20](https://simulepargne.com/budget_50_30_20.xlsx): fichier Excel gratuit.
+
+## Articles
+- [Combien rapporte 200 € par mois en 20 ans ?](https://simulepargne.com/articles/combien-rapporte-200-euros-par-mois.html)
+- [Pourquoi commencer à épargner à 25 ans change tout](https://simulepargne.com/articles/pourquoi-commencer-jeune.html)
+- [Vos abonnements vous coûtent combien vraiment ?](https://simulepargne.com/articles/controle-abonnements.html)
+- [Tous les articles](https://simulepargne.com/articles/)
+
+## À savoir
+- [À propos et méthode](https://simulepargne.com/a-propos.html): hypothèses des simulations, règles éditoriales.
+- Les chiffres sont des illustrations avant impôts et inflation. Les performances passées ne préjugent pas des performances futures.
