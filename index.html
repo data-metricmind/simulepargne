@@ -110,38 +110,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
 })(window,document,'script','dataLayer','GTM-KXWQPM96');</script>
 <!-- End Google Tag Manager -->
-<!-- Axeptio CMP -->
-<script>
-window.axeptioSettings = {
-  clientId: "69c95d6da2a6a8a13b675095",
-  cookiesVersion: "simulepargne-fr",
-  googleConsentMode: "advanced"
-};
-(function(d, s) {
-  var t = d.getElementsByTagName(s)[0],
-      e = d.createElement(s);
-  e.async = true;
-  e.src = "//static.axept.io/sdk.js";
-  t.parentNode.insertBefore(e, t);
-})(document, "script");
-// Écoute consentement Axeptio → mise à jour Consent Mode v2
-void 0 === window._axeptio_userConsent && (window._axeptio_userConsent = {});
-document.addEventListener("axeptio_cookies_complete", function(e) {
-  var choices = e.detail || {};
-  gtag('consent', 'update', {
-    'analytics_storage': choices.google_analytics ? 'granted' : 'denied',
-    'ad_storage':        choices.google_ads       ? 'granted' : 'denied',
-    'ad_user_data':      choices.google_ads       ? 'granted' : 'denied',
-    'ad_personalization':choices.google_ads       ? 'granted' : 'denied'
-  });
-  // Événement dataLayer pour GTM
-  window.dataLayer = window.dataLayer || [];
-  dataLayer.push({
-    event: 'axeptio_consent_update',
-    analytics_consent: choices.google_analytics ? 'granted' : 'denied'
-  });
-});
-</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
