@@ -4,7 +4,7 @@
 
 ## Outils
 - [Simulateur d'épargne](https://simulepargne.com/#simulateur): projection par intérêts composés avec capital, versement mensuel, taux et durée. Le taux utilisé est toujours affiché.
-- [Quiz épargne](https://simulepargne.com/quiz.html): 8 questions pour tester ses connaissances, et une version en famille (8-14 ans), avec explications.
+- [Quiz épargne](https://simulepargne.com/quiz.html): trois quiz gratuits avec explications : adultes (8 questions), enfants de 7 à 12 ans (8 questions, thème bonbons et tirelire) et parents (5 questions).
 - [Modèle de budget 50/30/20](https://simulepargne.com/budget_50_30_20.xlsx): fichier Excel gratuit.
 
 ## Articles
